@@ -4,6 +4,7 @@
   "region_unavailable": "Cytoid.io might be unavailable in your region",
   "region_unavailable_content": "Certain required services，including Google Recaptcha，Google Cloud Storage，Twitter，Discord, might fail to load. For better user experience, please visit our optimized website.",
   "tos": "Terms of Service",
+  "privacy_policy": "Privacy Policy",
   "community_guidelines": "Community Guidelines",
   "dmca": "Copyright (DMCA)",
   "status": "Status",

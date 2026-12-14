@@ -19,6 +19,10 @@ const links: {
     to: { name: 'pages-id', params: { id: 'terms' } },
   },
   {
+    name: () => t('general.privacy_policy'),
+    to: { name: 'pages-id', params: { id: 'privacy-policy' } },
+  },
+  {
     name: () => t('general.status'),
     to: 'https://github.com/Cytoid/',
   },
